@@ -1,0 +1,6 @@
+{
+  "name": "세이프체크 프로",
+  "description": "전기/기계 법정 안전점검, Tier 기반 스마트 매칭, 에스크로 결제 및 사후관리 통합 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
